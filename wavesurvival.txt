@@ -1,0 +1,5 @@
+mod_version=1.26.0
+mod_sha256=24687bb68bf0e9fb13d0acf2db71e2069307e33cbf723e286c7bd3d040605f85
+loader_version=5.4.2360
+loader_sha256=6bca77b1016acfe0ffaebb6534c84b12ae8d12e5a96abbf59ec6e4526204fc6f
+mod_files=WaveSurvival-1.26.0-24687bb6.part1,WaveSurvival-1.26.0-24687bb6.part2
