@@ -1,5 +1,5 @@
-mod_version=1.33.0
-mod_sha256=7ca66b52ca1bd19bfff219e88d6379b8959f9177a327870bb9da792b9d20e7df
+mod_version=1.35.0
+mod_sha256=f177cab62976d8f8a9e4e320e06af9e60a252dad5b2158b5c22f4156a52f8f82
 loader_version=5.4.2360
 loader_sha256=6bca77b1016acfe0ffaebb6534c84b12ae8d12e5a96abbf59ec6e4526204fc6f
-mod_files=WaveSurvival-1.33.0-7ca66b52.part1,WaveSurvival-1.33.0-7ca66b52.part2
+mod_files=WaveSurvival-1.35.0-f177cab6.part1,WaveSurvival-1.35.0-f177cab6.part2
