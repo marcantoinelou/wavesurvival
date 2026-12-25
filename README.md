@@ -8,11 +8,10 @@ Your normal game stays normal. The mod only starts from its own icon, and only w
 |---|---|
 | **Windows** | [WaveSurvival-Windows.zip](https://github.com/marcantoinelou/wavesurvival/raw/main/WaveSurvival-Windows.zip) |
 | **Linux** | [WaveSurvival-Linux.zip](https://github.com/marcantoinelou/wavesurvival/raw/main/WaveSurvival-Linux.zip) |
-| **Mod manager** (Thunderstore Mod Manager, r2modman) | [WaveSurvival-Thunderstore.zip](https://github.com/marcantoinelou/wavesurvival/raw/main/WaveSurvival-Thunderstore.zip) |
 
 You do not need the `.part1` and `.part2` files on this page. The installer uses them for updates.
 
-**Contents:** [Before you start](#before-you-start) · [Windows](#install-on-windows) · [Linux](#install-on-linux) · [Mod manager](#install-with-a-mod-manager) · [First game](#your-first-game) · [Friends](#play-with-friends) · [Updates](#updates) · [Uninstall](#uninstall) · [Problems](#problems-and-fixes)
+**Contents:** [Before you start](#before-you-start) · [Windows](#install-on-windows) · [Linux](#install-on-linux) · [First game](#your-first-game) · [Friends](#play-with-friends) · [Updates](#updates) · [Uninstall](#uninstall) · [Problems](#problems-and-fixes)
 
 ---
 
@@ -94,20 +93,6 @@ VALHEIM_DIR="/path/to/Valheim" bash wavesurvival.sh
 
 ---
 
-## Install with a mod manager
-
-Only if you already use Thunderstore Mod Manager or r2modman. **This version does not update itself.**
-
-1. Download [WaveSurvival-Thunderstore.zip](https://github.com/marcantoinelou/wavesurvival/raw/main/WaveSurvival-Thunderstore.zip). Do not extract it.
-2. In the mod manager, choose Valheim and make a new profile.
-3. Install **BepInExPack Valheim** in that profile.
-4. Go to **Settings** > **Import local mod** and choose the zip.
-5. Click **Start modded**.
-
-For each new version, download the zip here again and import it again.
-
----
-
 ## Your first game
 
 1. Start the game with the mod.
@@ -133,11 +118,9 @@ For each new version, download the zip here again and import it again.
 
 ## Updates
 
-**Windows and Linux installer:** automatic. Each time you start the game with the mod, it looks for a new version here and installs it first. If you skipped some versions, you go straight to the newest one. Without internet, you play with the version you have.
+**Automatic.** Each time you start the game with the mod, it looks for a new version here and installs it first. If you skipped some versions, you go straight to the newest one. Without internet, you play with the version you have.
 
 If a friend has a new version and you do not: close the game and start it again from the **Valheim WaveSurvival** icon.
-
-**Mod manager:** not automatic. Download and import the zip again.
 
 ---
 
@@ -152,8 +135,6 @@ Your worlds and characters are never touched. The wave progress of worlds you ho
 ```bash
 ~/.local/share/wavesurvival/wavesurvival.sh uninstall
 ```
-
-**Mod manager:** remove WaveSurvival from the profile, or delete the profile.
 
 ---
 
