@@ -1,6 +1,6 @@
 # WaveSurvival: the code
 
-This is the source code of the mod, version 1.55.2. To play you do not need it: use the installers on the [front page](../README.md).
+This is the source code of the mod, version 1.56.1. To play you do not need it: use the installers on the [front page](../README.md).
 
 The code is in [WaveSurvival-source.zip](WaveSurvival-source.zip). Inside it:
 
