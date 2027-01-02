@@ -1,5 +1,5 @@
-mod_version=1.55.0
-mod_sha256=960745b96dcbfc52c81f47d5df8196156318faa0e2119c8e2c18c0ac9c9641ca
+mod_version=1.55.2
+mod_sha256=958a8aaf76bc9ee4c1e6a63729309ebaa2180b81dfd6cc11c08ce1bc03f6cdcf
 loader_version=5.4.2360
 loader_sha256=6bca77b1016acfe0ffaebb6534c84b12ae8d12e5a96abbf59ec6e4526204fc6f
-mod_files=WaveSurvival-1.55.0-960745b9.part1,WaveSurvival-1.55.0-960745b9.part2,WaveSurvival-1.55.0-960745b9.part3,WaveSurvival-1.55.0-960745b9.part4,WaveSurvival-1.55.0-960745b9.part5,WaveSurvival-1.55.0-960745b9.part6,WaveSurvival-1.55.0-960745b9.part7,WaveSurvival-1.55.0-960745b9.part8,WaveSurvival-1.55.0-960745b9.part9
+mod_files=WaveSurvival-1.55.2-958a8aaf.part1,WaveSurvival-1.55.2-958a8aaf.part2,WaveSurvival-1.55.2-958a8aaf.part3,WaveSurvival-1.55.2-958a8aaf.part4,WaveSurvival-1.55.2-958a8aaf.part5,WaveSurvival-1.55.2-958a8aaf.part6,WaveSurvival-1.55.2-958a8aaf.part7,WaveSurvival-1.55.2-958a8aaf.part8,WaveSurvival-1.55.2-958a8aaf.part9

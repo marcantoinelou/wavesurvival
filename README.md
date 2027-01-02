@@ -105,7 +105,7 @@ VALHEIM_DIR="/path/to/Valheim" bash wavesurvival.sh
 - **Boss waves wait** until everybody has pressed F7. If somebody is away, the host can type `starttimer 60` in the console.
 - **F8** opens the host menu with a slider for the difficulty. Only the host can use it, and the key can be changed in the settings.
 - **Tab** shows the score.
-- **Alone** you have 3 lives. **With friends** there are no lives: it is game over when everybody is dead at once.
+- **Alone** you have 3 lives. **With friends** you have 2 lives together: when everybody is dead at once, one is gone and the same wave comes again. Beating a boss gives one back.
 
 ---
 
